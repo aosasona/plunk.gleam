@@ -1,5 +1,5 @@
-import gleam/dynamic/decode.{type Decoder}
-import gleam/http/response.{type Response}
+// import gleam/dynamic/decode.{type Decoder}
+// import gleam/http/response.{type Response}
 // import plunk/instance
 // import plunk/internal/bridge
 // import plunk/types.{type PlunkError}
