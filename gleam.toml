@@ -11,8 +11,8 @@ internal_modules = ["plunk/internal/*"]
 [dependencies]
 gleam_stdlib = ">= 1.2.0 and < 2.0.0"
 gleam_http = ">= 4.5.0 and < 5.0.0"
-gleam_hackney = ">= 1.4.0 and < 2.0.0"
 gleam_json = ">= 3.1.0 and < 4.0.0"
+gleam_httpc = ">= 5.0.0 and < 6.0.0"
 
 [dev_dependencies]
 gleeunit = ">= 1.11.0 and < 2.0.0"
